@@ -223,3 +223,4 @@ jobs:
           command: deploy
           packageManager: pnpm
           wranglerVersion: "4.60.0"
+          # force index
